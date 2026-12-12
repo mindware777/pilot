@@ -1,0 +1,12 @@
+[package]
+name = "pilot"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+# rlib: linked by the Linux binary. cdylib: libpilot.so loaded by the Android shell.
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+ash = "0.38.0"
+openxr = "0.23.0"
